@@ -1,0 +1,17 @@
+{
+  "name": "benbrain",
+  "owner": {
+    "name": "Ben Matthys"
+  },
+  "metadata": {
+    "description": "Ben's collection of Copilot plugins"
+  },
+  "plugins": [
+    {
+      "name": "csharp",
+      "description": "Personal C# development skills",
+      "version": "0.1.0",
+      "source": "./plugins/dev/csharp"
+    }
+  ]
+}
