@@ -24,6 +24,12 @@ Non-Trigger phrases:
 - Keep formatting scoped to the requested work. Do not reformat unrelated code or generated files.
 - Formatting-only work must preserve behavior, evaluation order, condition grouping, and platform directives.
 
+### EditorConfig and CI Formatting
+
+- Before editing, inspect all applicable `.editorconfig` files, including inherited and nested settings, and apply them to every added or modified C# file. Repository rules take precedence over personal preferences.
+- Check complete file headers against `file_header_template` and its diagnostic severity, including existing headers in modified files and headers in new test files.
+- Run the repository's existing formatting and analyzer checks scoped to the changed files, including its CI-equivalent style check when available. Fix reported violations without reformatting unrelated files; report any checks that cannot run.
+
 ### Methods and Braces
 
 - Prefer block-bodied methods, including short helpers that return a single expression. Keep concise lambdas where appropriate; do not mechanically expand lambdas or expression-bodied properties.
@@ -127,7 +133,7 @@ return isEnabled
 2. Apply these preferences while implementing the requested change, rather than doing broad cleanup afterward.
 3. Review the diff for dense initializers, compact method bodies, and missing logical spacing. Keep declarations and straightforward calls on one line, and keep short ternary results together.
 4. For formatting-only changes, inspect a whitespace-insensitive diff and verify any expression-body conversions preserve semantics.
-5. Run relevant existing checks for code changes. Do not use a solution-wide formatter to enforce these preferences.
+5. Run the existing scoped formatting, analyzer, and other relevant checks for code changes. Do not use a solution-wide formatter to enforce these preferences.
 
 ## Provenance and Maintenance
 
