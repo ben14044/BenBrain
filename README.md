@@ -21,6 +21,16 @@ copilot plugin update csharp@benbrain
 
 If you already have a personal skill named `ben14044-csharp-style`, it takes precedence over the plugin's skill. Remove or relocate the personal copy if you want to use the plugin version.
 
+## Git plugin
+
+The `git` plugin contains `ben14044-branch-naming`, a skill for Ben's feature and hotfix branch naming convention.
+
+After adding the marketplace, install it with:
+
+```sh
+copilot plugin install git@benbrain
+```
+
 ## Pull requests plugin
 
 The `pull-requests` plugin contains `ben14044-pr-style`, a skill for writing pull request titles and descriptions in Ben's style while following the target repository's template and rules.
