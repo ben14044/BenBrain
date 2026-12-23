@@ -19,7 +19,7 @@ description: Use Ben Matthys's preferred tk build-feature workflow when preparin
 ## Workflow
 
 1. Run a feature build only when requested. It queues remote builds and uses checked-out branch names from the relevant local repositories, not uncommitted changes.
-2. Inspect the relevant repository branches and worktree state. Check that the intended commits and branches are available to the remote build; warn and ask before proceeding if they are not. Do not commit or push without permission.
+2. Inspect the relevant repository branches and worktree state. For Mobile and Studio builds, ignore `appmodule-design`: it is not included in the build. Check the other repositories in the build chain, and warn and ask if unrelated branches would be included or intended commits and branches are unavailable remotely. Do not commit or push without permission.
 3. Use the feature branch's final path component as `-n`, and select the requested targets or the Mobile and Studio default. Do not add platform flags unless requested: the command's defaults apply when none are specified.
 4. Run `tk build-feature` and report the actual outcome. Distinguish a queued or started build from a completed and successful build; do not claim artifacts or success without checking.
 5. If credentials are needed, let Ben provide them securely; never request or expose tokens in the conversation.
