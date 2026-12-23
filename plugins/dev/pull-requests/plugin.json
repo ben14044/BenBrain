@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pull-requests",
+  "description": "Personal pull request writing skills",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ben Matthys"
+  }
+}

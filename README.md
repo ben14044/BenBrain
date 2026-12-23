@@ -21,8 +21,20 @@ copilot plugin update csharp@benbrain
 
 If you already have a personal skill named `ben14044-csharp-style`, it takes precedence over the plugin's skill. Remove or relocate the personal copy if you want to use the plugin version.
 
+## Pull requests plugin
+
+The `pull-requests` plugin contains `ben14044-pr-style`, a skill for writing pull request titles and descriptions in Ben's style while following the target repository's template and rules.
+
+After adding the marketplace, install it with:
+
+```sh
+copilot plugin install pull-requests@benbrain
+```
+
+Update it manually with `copilot plugin update pull-requests@benbrain` if automatic updates are not enabled.
+
 ## Repository layout
 
-The marketplace catalog is in `.github/plugin/marketplace.json`. The C# plugin is in `plugins/dev/csharp`, with each skill in its own directory under `skills`.
+The marketplace catalog is in `.github/plugin/marketplace.json`. Plugins are under `plugins/dev`, with each skill in its own directory under the plugin's `skills` directory.
 
 This repository does not currently have a license. Its public availability does not grant permission to reuse its contents.
