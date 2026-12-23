@@ -43,6 +43,16 @@ copilot plugin install pull-requests@benbrain
 
 Update it manually with `copilot plugin update pull-requests@benbrain` if automatic updates are not enabled.
 
+## tk plugin
+
+The `tk` plugin contains `ben14044-tk-build-feature`, a skill for Ben's feature-build workflow.
+
+After adding the marketplace, install it with:
+
+```sh
+copilot plugin install tk@benbrain
+```
+
 ## Repository layout
 
 The marketplace catalog is in `.github/plugin/marketplace.json`. Plugins are under `plugins/dev`, with each skill in its own directory under the plugin's `skills` directory.
